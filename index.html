@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Secret 💖</title>
+
+<style>
+body{
+  margin:0;
+    font-family:Arial;
+      background:linear-gradient(180deg,#5b1fa6,#7b2ff7);
+        color:white;
+          height:100vh;
+            display:flex;
+              justify-content:center;
+                align-items:center;
+                  text-align:center;
+                  }
+
+                  .box{
+                    background:rgba(255,255,255,.15);
+                      padding:30px;
+                        border-radius:25px;
+                          width:85%;
+                            max-width:320px;
+                            }
+
+                            input,button{
+                              width:100%;
+                                padding:12px;
+                                  border:none;
+                                    border-radius:20px;
+                                      margin-top:15px;
+                                        font-size:16px;
+                                        }
+
+                                        button{
+                                          background:#ff6b81;
+                                            color:white;
+                                            }
+                                            </style>
+                                            </head>
+
+                                            <body>
+
+                                            <div class="box">
+                                              <h2>اكتبي تاريخ التعارف 💌</h2>
+                                                <input id="pass" placeholder="DD/MM">
+                                                  <button onclick="check()">دخول</button>
+                                                  </div>
+
+                                                  <script>
+                                                  function check(){
+                                                    if(document.getElementById("pass").value === "17/12"){
+                                                        window.location.href = "journey.html";
+                                                          }else{
+                                                              alert("مش دا التاريخ ❤️");
+                                                                }
+                                                                }
+                                                                </script>
+
+                                                                </body>
+                                                                </html>
